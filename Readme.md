@@ -14,4 +14,3 @@ This container provides an easy mechanism to test networking within a Kubernetes
 * openssl (for s\_client support)
 * ping
 * telnet
-* wget
